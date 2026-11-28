@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunil Sharma weds Meenakshi | 28 February 2027</title>
+<meta name="description" content="You are warmly invited to our wedding celebrations.">
+<meta property="og:title" content="Sunil Sharma weds Meenakshi | Wedding Invitation">
+<meta property="og:description" content="You are warmly invited to our wedding celebrations on 28 February 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf5ea; --ink:#3b1a1a; --maroon:#7a1f2b; --gold:#b98a2e; --card:#fffaf0; --line:#e3d3b0;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#2a1214; --ink:#f5e9d2; --maroon:#e0b25a; --gold:#e0b25a; --card:#3a1a1d; --line:#5a3a2a; }
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.2rem;line-height:1.6;text-align:center}
+.deva{font-family:"Tiro Devanagari Hindi","Cormorant Garamond",serif}
+section{padding:4.5rem 1.25rem;max-width:760px;margin:0 auto}
+h1,h2{font-weight:600;color:var(--maroon);line-height:1.15}
+h1{font-size:clamp(2.4rem,8vw,4.2rem)}
+h2{font-size:clamp(1.8rem,5vw,2.4rem);margin-bottom:.4rem}
+.sub{font-style:italic;opacity:.85;margin-bottom:2rem}
+.orn{color:var(--gold);letter-spacing:.4em;margin:1rem 0}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1.25rem;
+  background:radial-gradient(ellipse at 50% 0%,rgba(185,138,46,.18),transparent 60%)}
+.om{font-size:3rem;color:var(--gold)}
+.dates{font-size:1.6rem;letter-spacing:.2em;margin:1.2rem 0 .3rem}
+.btn{display:inline-block;margin-top:1.5rem;padding:.6rem 1.6rem;border:1px solid var(--maroon);color:var(--maroon);
+  text-decoration:none;border-radius:999px;font-size:1.05rem}
+.btn:hover,.btn:focus-visible{background:var(--maroon);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.shloka{font-size:1.5rem;line-height:1.9}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1.5rem 0}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem .3rem}
+.count b{display:block;font-size:2.2rem;color:var(--maroon);font-variant-numeric:tabular-nums}
+.count span{font-size:.9rem;opacity:.8}
+.fam{display:grid;gap:1.2rem;margin-top:1.5rem}
+@media(min-width:640px){.fam{grid-template-columns:1fr 1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.2rem}
+.box h3{color:var(--gold);font-weight:600;margin-bottom:.4rem}
+.events{display:grid;gap:1rem;margin-top:1.5rem;text-align:left}
+.ev{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;align-items:center}
+.ev .d{text-align:center;color:var(--maroon);font-weight:600;line-height:1.1}
+.ev .d big{display:block;font-size:2.4rem}
+.ev h3{font-size:1.4rem;color:var(--maroon)}
+.ev p{font-size:1.05rem;opacity:.9}
+.ev a,.venue a{color:var(--gold);font-size:1rem}
+.venue{margin-top:1.2rem}
+.rsvp{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.5rem}
+footer{padding:3rem 1.25rem 5rem;border-top:1px solid var(--line)}
+.top{display:inline-block;margin-top:1.5rem;color:var(--gold)}
+#music{position:fixed;right:1rem;bottom:1rem;background:var(--card);color:var(--maroon);border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:1rem;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.hero > *{animation:in 1s ease both}
+.hero > *:nth-child(2){animation-delay:.15s}.hero > *:nth-child(3){animation-delay:.3s}.hero > *:nth-child(4){animation-delay:.45s}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero > *{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="om deva" aria-hidden="true">ॐ</div>
+  <p class="sub" style="margin:0">Wedding Invitation</p>
+  <h1 id="title"></h1>
+  <p class="dates" id="dates"></p>
+  <a class="btn" href="#invite">Open Invitation</a>
+</header>
+
+<section id="invite">
+  <p class="shloka deva">सर्वे भवन्तु सुखिनः। सर्वे सन्तु निरामयाः।</p>
+  <p class="sub">May all be happy, may all be healthy</p>
+  <p class="orn">✦</p>
+  <p>With the blessings of our families we cordially invite you to celebrate the wedding of</p>
+  <h2 id="inviteNames" style="margin-top:1rem"></h2>
+  <p>We look forward to sharing these joyous celebrations with you.</p>
+</section>
+
+<section>
+  <h2>The countdown begins</h2>
+  <p class="sub">A new journey, a lifetime together</p>
+  <div class="count" role="timer" aria-live="off">
+    <div><b id="cd">0</b><span>Days</span></div>
+    <div><b id="ch">0</b><span>Hours</span></div>
+    <div><b id="cm">0</b><span>Minutes</span></div>
+    <div><b id="cs">0</b><span>Seconds</span></div>
+  </div>
+  <p id="countNote"></p>
+  <p class="orn">✦</p>
+  <p id="blessing"></p>
+  <p class="orn">✦</p>
+  <p id="request"></p>
+</section>
+
+<section>
+  <h2>Our families</h2>
+  <p class="sub">Two families, one celebration</p>
+  <p class="orn">✦</p>
+  <div class="fam">
+    <div class="box"><h3>✧ Bride's Family</h3><p id="brideFam"></p></div>
+    <div class="box"><h3>✧ Groom's Family</h3><p id="groomFam"></p></div>
+  </div>
+  <p style="margin-top:1.5rem">With the love and blessings of our families, we invite you to join us.</p>
+</section>
+
+<section>
+  <h2>Wedding celebrations</h2>
+  <p class="sub">Traditions, laughter and togetherness</p>
+  <p class="orn">✦</p>
+  <div class="events" id="events"></div>
+</section>
+
+<section>
+  <h2>Venues &amp; directions</h2>
+  <p class="sub">We can't wait to welcome you</p>
+  <p class="orn">✦</p>
+  <div id="venues"></div>
+</section>
+
+<section>
+  <h2>Warm regards &amp; RSVP</h2>
+  <p class="sub">We look forward to celebrating with you</p>
+  <p>Kindly let us know if you will be joining us.</p>
+  <div class="rsvp" id="rsvp"></div>
+</section>
+
+<footer>
+  <p>With love and regards,<br>Both families, relatives &amp; friends</p>
+  <p class="orn">✦</p>
+  <h2 id="footNames"></h2>
+  <p class="sub">A celebration of love, family &amp; forever</p>
+  <a class="top" href="#">Back to top ↑</a>
+</footer>
+
+<audio id="audio" loop preload="none"></audio>
+<button id="music" type="button" aria-pressed="false">♫ Music: Off</button>
+
+<script>
+/* ============ EDIT YOUR DETAILS HERE ============ */
+const MAP = "https://maps.app.goo.gl/UjtpEjxL8y5Yb4uy8";
+const CONFIG = {
+  bride: "Sunil Sharma",
+  groom: "Meenakshi",
+  dateRange: "28 FEBRUARY 2027",
+  // Countdown target (+05:30 = India Standard Time)
+  countdownTo: "2027-02-28T19:00:00+05:30",
+  countdownLabel: "Counting down to the Baraat Reception on 28 February 2027 at 7:00 PM (India time).",
+  blessing: "With the blessings of Smt. Satya Devi & Late Sh. Nanak Chand",
+  request: "We request you to grace and bless the wedding celebrations of their beloved granddaughter, Sunil Sharma.",
+  brideFamily: "Smt. Suman Lata & Hon. Flying Officer Ishwar Singh (Retd.)",
+  groomFamily: "Smt. Veena Kumari & Sh. Narinder Singh Guleria",
+  events: [
+    { day: "28", mon: "FEB 2027", name: "Dham",            time: "1:30 PM", place: "Village Batt",       map: MAP },
+    { day: "28", mon: "FEB 2027", name: "Samuhat",         time: "8:00 AM", place: "Village Batt",       map: MAP },
+    { day: "28", mon: "FEB 2027", name: "Barat Reception", time: "7:00 PM", place: "Maple Farm, Nurpur", map: MAP },
+    { day: "28", mon: "FEB 2027", name: "Vidai",           time: "7:00 AM", place: "Maple Farm, Nurpur", map: MAP }
+  ],
+  venues: [
+    { name: "Bride's Residence", address: "Village Batt, P.O. Kharota, Tehsil Jawali, District Kangra (H.P.)", map: MAP },
+    { name: "Maple Farm",        address: "Nurpur, Himachal Pradesh 176201", map: MAP }
+  ],
+  rsvp: [
+    { name: "Shri Krishan",     link: "https://wa.me/919909651577" },
+    { name: "Mr. Ishwar Singh", link: "https://wa.me/919909651577" },
+    { name: "Sunil",            link: "https://wa.me/919909651577" }
+  ],
+  music: "Music.mpeg"
+};
+/* ================================================= */
+
+const $ = id => document.getElementById(id);
+const el = (tag, attrs = {}, html = "") => { const e = document.createElement(tag); Object.assign(e, attrs); e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+$("title").innerHTML = `${esc(CONFIG.bride)} weds ${esc(CONFIG.groom)}`;
+$("inviteNames").innerHTML = `${esc(CONFIG.bride)} with ${esc(CONFIG.groom)}`;
+$("footNames").innerHTML = `${esc(CONFIG.bride.split(" ")[0])} &amp; ${esc(CONFIG.groom.split(" ")[0])}`;
+$("dates").textContent = CONFIG.dateRange;
+$("countNote").textContent = CONFIG.countdownLabel;
+$("blessing").textContent = CONFIG.blessing;
+$("request").textContent = CONFIG.request;
+$("brideFam").textContent = CONFIG.brideFamily;
+$("groomFam").textContent = CONFIG.groomFamily;
+
+CONFIG.events.forEach(e => $("events").append(el("div", {className:"ev"}, `
+  <div class="d"><big>${esc(e.day)}</big>${esc(e.mon)}</div>
+  <div><h3>${esc(e.name)}</h3><p>◷ ${esc(e.time)} · ⌖ ${esc(e.place)}</p>
+  <a href="${esc(e.map)}" target="_blank" rel="noopener">View Location</a></div>`)));
+
+CONFIG.venues.forEach(v => $("venues").append(el("div", {className:"box venue"}, `
+  <h3>${esc(v.name)}</h3><p>${esc(v.address)}</p>
+  <a href="${esc(v.map)}" target="_blank" rel="noopener">📍 View on Google Maps</a>`)));
+
+CONFIG.rsvp.forEach(r => $("rsvp").append(el("a", {className:"btn", href:r.link, target:"_blank", rel:"noopener"}, `Wedding RSVP: ${esc(r.name)} ↗`)));
+
+// Countdown
+const target = new Date(CONFIG.countdownTo).getTime();
+function tick(){
+  const s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  $("cd").textContent = Math.floor(s / 86400);
+  $("ch").textContent = String(Math.floor(s % 86400 / 3600)).padStart(2,"0");
+  $("cm").textContent = String(Math.floor(s % 3600 / 60)).padStart(2,"0");
+  $("cs").textContent = String(s % 60).padStart(2,"0");
+}
+tick(); setInterval(tick, 1000);
+
+// Music (browsers require a tap to start audio)
+const btn = $("music"), audio = $("audio");
+if (!CONFIG.music) { btn.hidden = true; }
+else {
+  audio.src = CONFIG.music;
+  btn.onclick = () => {
+    const on = audio.paused;
+    on ? audio.play().catch(() => {}) : audio.pause();
+    btn.textContent = "♫ Music: " + (on ? "On" : "Off");
+    btn.setAttribute("aria-pressed", on);
+  };
+}
+</script>
+</body>
+</html>
