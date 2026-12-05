@@ -93,8 +93,6 @@ footer{padding:3rem 1.25rem 5rem;border-top:1px solid var(--line)}
   </div>
   <p id="countNote"></p>
   <p class="orn">✦</p>
-  <p id="blessing"></p>
-  <p class="orn">✦</p>
   <p id="request"></p>
 </section>
 
@@ -103,8 +101,8 @@ footer{padding:3rem 1.25rem 5rem;border-top:1px solid var(--line)}
   <p class="sub">Two families, one celebration</p>
   <p class="orn">✦</p>
   <div class="fam">
-    <div class="box"><h3>✧ Bride's Family</h3><p id="brideFam"></p></div>
-    <div class="box"><h3>✧ Groom's Family</h3><p id="groomFam"></p></div>
+    <div class="box"><h3>✧ Groom's Family</h3><p id="brideFam"></p></div>
+    <div class="box"><h3>✧ Bride's Family</h3><p id="groomFam"></p></div>
   </div>
   <p style="margin-top:1.5rem">With the love and blessings of our families, we invite you to join us.</p>
 </section>
@@ -143,7 +141,8 @@ footer{padding:3rem 1.25rem 5rem;border-top:1px solid var(--line)}
 
 <script>
 /* ============ EDIT YOUR DETAILS HERE ============ */
-const MAP = "https://maps.app.goo.gl/UjtpEjxL8y5Yb4uy8";
+const MAP_HOME  = "https://maps.app.goo.gl/GAvjFdM8Cqdx8fgp9"; // Fauji ka Ghar (events)
+const MAP_HALL  = "https://maps.app.goo.gl/P1r6efowXH5fHA1D6"; // Maa Bhagwati Palace (events)
 const CONFIG = {
   bride: "Sunil Sharma",
   groom: "Meenakshi",
@@ -151,24 +150,24 @@ const CONFIG = {
   // Countdown target (+05:30 = India Standard Time)
   countdownTo: "2027-02-28T19:00:00+05:30",
   countdownLabel: "Counting down to the Baraat Reception on 28 February 2027 at 7:00 PM (India time).",
-  blessing: "With the blessings of Smt. Satya Devi & Late Sh. Nanak Chand",
   request: "We request you to grace and bless the wedding celebrations of their beloved granddaughter, Sunil Sharma.",
   brideFamily: "Smt. Suman Lata & Hon. Flying Officer Ishwar Singh (Retd.)",
-  groomFamily: "Smt. Veena Kumari & Sh. Narinder Singh Guleria",
+  groomFamily: "Smt. Veena Kumari & Sh. Sunil",
   events: [
-    { day: "28", mon: "FEB 2027", name: "Dham",            time: "1:30 PM", place: "Village Batt",       map: MAP },
-    { day: "28", mon: "FEB 2027", name: "Samuhat",         time: "8:00 AM", place: "Village Batt",       map: MAP },
-    { day: "28", mon: "FEB 2027", name: "Barat Reception", time: "7:00 PM", place: "Maple Farm, Nurpur", map: MAP },
-    { day: "28", mon: "FEB 2027", name: "Vidai",           time: "7:00 AM", place: "Maple Farm, Nurpur", map: MAP }
+    { day: "28", mon: "FEB 2027", name: "Dham",            time: "1:30 PM", place: "Fauji ka Ghar",       map: MAP_HOME },
+    { day: "28", mon: "FEB 2027", name: "Samuhat",         time: "8:00 AM", place: "Fauji ka Ghar",       map: MAP_HOME },
+    { day: "28", mon: "FEB 2027", name: "Barat Reception", time: "7:00 PM", place: "Maa Bhagwati Palace", map: MAP_HALL },
+    { day: "28", mon: "FEB 2027", name: "Vidai",           time: "7:00 AM", place: "Maa Bhagwati Palace", map: MAP_HALL }
   ],
   venues: [
-    { name: "Bride's Residence", address: "Village Batt, P.O. Kharota, Tehsil Jawali, District Kangra (H.P.)", map: MAP },
-    { name: "Maple Farm",        address: "Nurpur, Himachal Pradesh 176201", map: MAP }
+    { name: "Groom's Residence",  address: "Fauji ka Ghar, Laxmi Garden, Loni Road, Ghaziabad (U.P.)", map: "https://maps.app.goo.gl/mxttYn8jqJVFUSds6" },
+    { name: "Maa Bhagwati Palace", address: "Indirapuri, Opp. Maharana Pratap Park, Loni Road, Ghaziabad", map: "https://maps.app.goo.gl/BvwYRiGk6zVv1a2N7" }
   ],
   rsvp: [
-    { name: "Shri Krishan",     link: "https://wa.me/919909651577" },
-    { name: "Mr. Ishwar Singh", link: "https://wa.me/919909651577" },
-    { name: "Sunil",            link: "https://wa.me/919909651577" }
+    { name: "Shri Krishan",       link: "https://wa.me/919599404444" },
+    { name: "Mr. Ishwar Singh",   link: "https://wa.me/919113574665" },
+    { name: "Ashwini (Madhav)",   link: "https://wa.me/919909651588" },
+    { name: "Himanshu",           link: "https://wa.me/919718404444" }
   ],
   music: "Music.mpeg"
 };
@@ -183,7 +182,6 @@ $("inviteNames").innerHTML = `${esc(CONFIG.bride)} with ${esc(CONFIG.groom)}`;
 $("footNames").innerHTML = `${esc(CONFIG.bride.split(" ")[0])} &amp; ${esc(CONFIG.groom.split(" ")[0])}`;
 $("dates").textContent = CONFIG.dateRange;
 $("countNote").textContent = CONFIG.countdownLabel;
-$("blessing").textContent = CONFIG.blessing;
 $("request").textContent = CONFIG.request;
 $("brideFam").textContent = CONFIG.brideFamily;
 $("groomFam").textContent = CONFIG.groomFamily;
